@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sigma Group Tuition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sigma Group Tuition</h1>
+    <p>Best Coaching for Science & Maths (Class 9–12)</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Sigma Tuition</h2>
+    <p>We provide top-quality coaching for students to achieve their goals.</p>
+</section>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+    <ul>
+        <li>Class 9–10 (Maths & Science)</li>
+        <li>Class 11–12 Science (PCM / PCB)</li>
+        <li>Board Exam Preparation</li>
+    </ul>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Experienced teachers with excellent results every year.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: 9876543210</p>
+    <p>📍 Location: Rajkot</p>
+</section>
+
+<footer>
+    <p>© 2026 Sigma Group Tuition</p>
+</footer>
+
+</body>
+</html>
